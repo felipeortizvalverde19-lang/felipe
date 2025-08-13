@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portafolio - Felipe Ortiz (POLLOxARG)</title>
+  <style>
+    :root{--accent:#2b9cff;--muted:#6b6b6b;--bg:#0f1720;--card:#0f1728;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{font-family:Inter,Segoe UI,system-ui,Arial,sans-serif;background:linear-gradient(180deg,#071029 0%, #081221 100%);color:#e6eef8;margin:0;padding:32px}
+    .container{max-width:980px;margin:0 auto;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:12px;padding:28px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:10px;overflow:hidden;flex:0 0 120px;border:3px solid rgba(255,255,255,0.06)}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    h1{margin:0;font-size:22px}
+    .subtitle{color:var(--muted);margin-top:6px}
+    main{display:grid;grid-template-columns:1fr 340px;gap:22px;margin-top:20px}
+    .card{background:var(--card);padding:16px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    .section + .section{margin-top:14px}
+    .servers-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+    .server-item{display:flex;align-items:center;gap:10px}
+    .server-item img{width:40px;height:40px;border-radius:6px;object-fit:cover}
+    .label{font-weight:600}
+    .muted{color:var(--muted);font-size:14px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .skill{background:var(--glass);padding:8px 10px;border-radius:999px;font-size:13px;border:1px solid rgba(255,255,255,0.02)}
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:880px){main{grid-template-columns:1fr;}
+      .avatar{width:88px;height:88px;flex:0 0 88px}}
+    .contact-list{list-style:none;padding:0;margin:0}
+    .contact-list li{margin-bottom:8px}
+    .download-btn{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:8px;background:var(--accent);color:#06202b;font-weight:700;text-decoration:none}
+    .small-muted{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <!--
+    Para que las imágenes se muestren correctamente coloca los archivos de imagen
+    en la misma carpeta que este archivo HTML y conserva los nombres tal cual.
+
+    Nombres de archivos usados (se corresponden con las imágenes que subiste):
+    - e47b101d-4c18-4a26-9c5c-2deb7ce2c641.png  (foto principal)
+    - f6f07e29-c58d-456a-a76f-6009fd349170.png  (SpookMc)
+    - 30bb6dce-03fe-45e4-b4e3-e4dab23c9e5c.png  (Haliacraft)
+    - 66c2bf2f-2bfa-4dc0-8683-f51326443801.png  (DoomLand)
+    - 245950cf-1751-46ad-b7b1-f69421506b59.png  (ElixirMc)  <!-- Note: check name -->
+    - 30510860-bab9-44fe-9d09-2bcbb1526b95.png  (Minefun)
+    - dc61d035-6165-44e0-83c7-bea78c3b02e1.png  (Luvi Craft)
+
+    Si quieres, puedo generar una versión con las imágenes embebidas (data URIs).
+  -->
+  <div class="container">
+    <header>
+      <div class="avatar"><img src="e47b101d-4c18-4a26-9c5c-2deb7ce2c641.png" alt="Foto"></div>
+      <div>
+        <h1>Felipe Ortiz <span class="small-muted">(POLLOxARG)</span></h1>
+        <div class="subtitle">Staff experimentado en servidores de Minecraft — Gestión, Moderación y Soporte</div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card section">
+          <h2>1. Presentación</h2>
+          <p>Soy <strong>Felipe Ortiz</strong>, un <strong>staff experimentado</strong> en servidores de Minecraft, especializado en la gestión, moderación y soporte a la comunidad. Mi misión es mantener un entorno justo, divertido y seguro para todos los jugadores, contribuyendo al crecimiento y estabilidad del servidor.</p>
+        </div>
+
+        <div class="card section">
+          <h2>2. Trayectoria y Rango</h2>
+          <ul class="servers-list">
+            <li class="server-item"><img src="f6f07e29-c58d-456a-a76f-6009fd349170.png" alt="SpookMc logo"><div><div class="label">SpookMc</div><div class="muted">Helper</div></div></li>
+            <li class="server-item"><img src="30bb6dce-03fe-45e4-b4e3-e4dab23c9e5c.png" alt="Haliacraft logo"><div><div class="label">Haliacraft</div><div class="muted">Sr. Mod</div></div></li>
+            <li class="server-item"><img src="66c2bf2f-2bfa-4dc0-8683-f51326443801.png" alt="DoomLand logo"><div><div class="label">DoomLand</div><div class="muted">Sr. Mod</div></div></li>
+            <li class="server-item"><img src="245950cf-1751-46ad-b7b1-f69421506c59.png" alt="ElixirMc logo"><div><div class="label">ElixirMc</div><div class="muted">Mod</div></div></li>
+            <li class="server-item"><img src="30510860-bab9-44fe-9d09-2bcbb1526b95.png" alt="Minefun logo"><div><div class="label">Minefun</div><div class="muted">Mod</div></div></li>
+            <li class="server-item"><div style="width:40px;height:40px;border-radius:6px;background:rgba(255,255,255,0.02);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--muted)">No logo</div><div><div class="label">RayoMc</div><div class="muted">Sr. Mod</div></div></li>
+            <li class="server-item"><img src="dc61d035-6165-44e0-83c7-bea78c3b02e1.png" alt="Luvi Craft logo"><div><div class="label">Luvi Craft</div><div class="muted">Mod+</div></div></li>
+          </ul>
+
+          <div style="margin-top:12px">
+            <div class="small-muted">Principales responsabilidades:</div>
+            <ul>
+              <li>Moderación del chat y resolución de conflictos.</li>
+              <li>Gestión de reportes y aplicación de sanciones.</li>
+              <li>Organización de eventos y actividades comunitarias.</li>
+              <li>Asistencia técnica a jugadores.</li>
+              <li><strong>Guía a nuevos miembros del staff y coordinación/administración de su comportamiento.</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card section">
+          <h2>3. Habilidades</h2>
+          <div class="skills">
+            <div class="skill">Comunicación efectiva</div>
+            <div class="skill">Comandos & plugins avanzados</div>
+            <div class="skill">Screen share (SS) avanzado</div>
+            <div class="skill">Detección de bugs & exploits</div>
+            <div class="skill">Organización de eventos</div>
+            <div class="skill">Toma de decisiones imparcial</div>
+            <div class="skill">Trabajo en equipo</div>
+          </div>
+        </div>
+
+        <div class="card section">
+          <h2>4. Información Personal</h2>
+          <p><strong>Nombre:</strong> Felipe Ortiz<br>
+          <strong>Alias en Minecraft:</strong> POLLOxARG<br>
+          <strong>País:</strong> Argentina<br>
+          <strong>Correo:</strong> <a href="mailto:felipeortizvalverde19@gmail.com">felipeortizvalverde19@gmail.com</a></p>
+        </div>
+
+        <div class="card section">
+          <h2>5. Conclusión</h2>
+          <p>Como staff experimentado, mi compromiso es mantener servidores de calidad, donde cada jugador pueda disfrutar de una experiencia segura y justa. Estoy siempre dispuesto a aprender y adaptarme a nuevas herramientas para optimizar mi trabajo, colaborando estrechamente con el equipo y la comunidad.</p>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3>Contacto</h3>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> felipeortizvalverde19@gmail.com</li>
+            <li><strong>Minecraft:</strong> POLLOxARG</li>
+            <li class="small-muted">Puedes descargar este portafolio como archivo .html y colocarlo junto a las imágenes para usarlo localmente.</li>
+          </ul>
+          <a class="download-btn" href="#" onclick="downloadHTML()">Descargar HTML</a>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4>Resumen rápido</h4>
+          <p class="small-muted">Staff experimentado con historial en múltiples servidores. Fuerte en moderación, guía a nuevos staff y detección de trampas mediante screen share.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      Portafolio generado por ChatGPT · Última modificación: 08/08/2025
+    </footer>
+  </div>
+
+  <script>
+    function downloadHTML(){
+      const blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;a.download = 'Portafolio_Felipe_Ortiz.html';
+      document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
